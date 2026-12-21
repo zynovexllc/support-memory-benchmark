@@ -1,0 +1,18 @@
+{
+ "threads": 600,
+ "duplicates_removed": 22,
+ "solved_threads": 530,
+ "cases_kept": 474,
+ "rejected": {
+  "complaint": 19,
+  "unresolved": 15,
+  "bad_intent": 4
+ },
+ "knowledge_items": 31,
+ "changed_intents": [
+  "cancel_subscription",
+  "refund_request",
+  "shipping_international"
+ ],
+ "a_chunks": 1533
+}

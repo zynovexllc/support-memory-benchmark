@@ -1,0 +1,65 @@
+[
+ {
+  "doc_id": "POL-2025",
+  "title": "Customer Policies (effective 2025-01-01)",
+  "effective": "2025-01-01",
+  "supersedes": null,
+  "sections": {
+   "refund_courses": "Course refunds: you can request a full refund within 14 days of purchase.",
+   "refund_physical": "Physical products (kits, sketchbooks) can be returned within 30 days if unopened; the customer pays return shipping.",
+   "shipping_international": "International shipping: we ship to Canada, the UK and the EU only, flat rate $9.95, delivery in 7-14 business days.",
+   "cancellation": "Subscription cancellation takes effect immediately and course access ends right away.",
+   "coupons": "Coupons: only one coupon code can be used per order; codes cannot be combined or stacked.",
+   "certificate": "Certificates: complete at least 80% of the lessons and pass the final quiz, then download the certificate from Dashboard > Certificates.",
+   "change_address": "Address changes are possible only while an order is still processing (not yet shipped). Once shipped, the address cannot be changed; contact the carrier with the tracking number.",
+   "double_charge": "Duplicate charges: if two captured payments exist for the same order, we refund the duplicate payment.",
+   "order_delay": "Domestic orders ship in 1-2 business days and arrive in 3-5 business days. If a shipped package has had no tracking movement for 10 business days we open a carrier trace (escalate to the shipping team).",
+   "course_access": "Course access: purchases unlock instantly. If a student cannot see a course, resend the access e-mail from the order.",
+   "refund_timing": "Approved refunds go back to the original payment method and appear in 5-10 business days.",
+   "upgrade_plan": "Plans: All-Access Monthly is $19/month and All-Access Annual is $179/year."
+  }
+ },
+ {
+  "doc_id": "POL-2026",
+  "title": "Customer Policies (effective 2026-06-01)",
+  "effective": "2026-06-01",
+  "supersedes": "POL-2025",
+  "sections": {
+   "refund_courses": "Course refunds: you can request a full refund within 30 days of purchase, as long as you have completed less than 30% of the course.",
+   "refund_physical": "Physical products (kits, sketchbooks) can be returned within 30 days if unopened; the customer pays return shipping.",
+   "shipping_international": "International shipping: we ship to Canada, the UK, the EU and Australia, flat rate $14.95, delivery in 7-14 business days.",
+   "cancellation": "When you cancel a subscription you keep access until the end of the current billing period. We do not give partial refunds for unused time.",
+   "coupons": "Coupons: only one coupon code can be used per order; codes cannot be combined or stacked.",
+   "certificate": "Certificates: complete at least 80% of the lessons and pass the final quiz, then download the certificate from Dashboard > Certificates.",
+   "change_address": "Address changes are possible only while an order is still processing (not yet shipped). Once shipped, the address cannot be changed; contact the carrier with the tracking number.",
+   "double_charge": "Duplicate charges: if two captured payments exist for the same order, we refund the duplicate payment.",
+   "order_delay": "Domestic orders ship in 1-2 business days and arrive in 3-5 business days. If a shipped package has had no tracking movement for 10 business days we open a carrier trace (escalate to the shipping team).",
+   "course_access": "Course access: purchases unlock instantly. If a student cannot see a course, resend the access e-mail from the order.",
+   "refund_timing": "Approved refunds go back to the original payment method and appear in 5-10 business days.",
+   "upgrade_plan": "Plans: All-Access Monthly is $19/month and All-Access Annual is $179/year."
+  }
+ },
+ {
+  "doc_id": "PRODUCTS",
+  "title": "Product catalogue",
+  "effective": "2026-01-01",
+  "supersedes": null,
+  "sections": {
+   "K-WSK": "Watercolor Starter Kit ($49): 12 half-pan watercolors, 3 round brushes (sizes 2, 6, 10), a 300 gsm cold-press pad (12 sheets) and a mixing palette. Pairs with the Watercolor Foundations course.",
+   "K-BPS": "Brush Pen Set ($24): 10 dual-tip brush pens, water-based ink, works with the Calligraphy Basics course.",
+   "K-SB": "A4 Sketchbook ($15): 120 gsm paper, 80 pages, lay-flat binding.",
+   "C-WF": "Watercolor Foundations ($89): 24 video lessons, lifetime access, certificate on completion.",
+   "C-DIP": "Digital Illustration Pro ($129): 36 lessons using Procreate or Krita, certificate on completion.",
+   "C-CB": "Calligraphy Basics ($59): 18 lessons, printable practice sheets."
+  }
+ },
+ {
+  "doc_id": "BRAND",
+  "title": "Brand voice guide",
+  "effective": "2025-01-01",
+  "supersedes": null,
+  "sections": {
+   "voice": "Brightleaf brand voice guide: warm, encouraging and concise (under 150 words). Greet the customer by first name. Use plain language, no jargon, no blame. Acknowledge the problem in one sentence, give the concrete answer or next step, and close with 'Happy creating,' followed by 'The Brightleaf Team'. Never promise anything that is not in policy or in the order data. Never share another customer's information."
+  }
+ }
+]

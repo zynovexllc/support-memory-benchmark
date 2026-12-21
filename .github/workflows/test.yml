@@ -1,0 +1,48 @@
+name: test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  offline:
+    name: lint, unit tests, offline report
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install ruff matplotlib
+      - name: Lint
+        run: ruff check .
+      - name: Unit tests (includes rebuilding summary.json from the raw logs)
+        run: python -m unittest discover -s tests -t . -v
+      - name: Offline report reproduces the committed numbers
+        run: |
+          make report
+          git diff --exit-code -- results/main/summary.json
+  replay:
+    name: keyless replay of the full pipeline from cache
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Replay (no API key, LLM_CACHE_ONLY=1) and diff against results/main
+        run: make replay
+      - name: Stop services
+        if: always()
+        run: docker compose down -v

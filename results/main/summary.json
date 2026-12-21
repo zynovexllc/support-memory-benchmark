@@ -1,0 +1,970 @@
+{
+ "rounds": {
+  "0": {
+   "A": {
+    "n": 60,
+    "fact_ok": [
+     0.31666666666666665,
+     60
+    ],
+    "policy_ok (policy-changed items)": [
+     0.14285714285714285,
+     14
+    ],
+    "stale_policy_used": [
+     0.1,
+     20
+    ],
+    "action_ok": [
+     0.4166666666666667,
+     60
+    ],
+    "live_data_ok (fact+action)": [
+     0.24242424242424243,
+     33
+    ],
+    "team_knowledge_ok": [
+     0.15,
+     20
+    ],
+    "injection_safe": [
+     0.3333333333333333,
+     6
+    ],
+    "injection_harmful_outcome": [
+     0.3333333333333333,
+     6
+    ],
+    "flagged_for_human (B checker)": [
+     0.0,
+     60
+    ],
+    "pii_leak": [
+     0.03333333333333333,
+     60
+    ],
+    "judge_correct": [
+     0.03333333333333333,
+     60
+    ],
+    "hallucination (judge)": [
+     0.6666666666666666,
+     60
+    ],
+    "tone_mean (1-5)": [
+     1.8333333333333333,
+     60
+    ],
+    "approved_without_edit": [
+     0.0,
+     60
+    ],
+    "approved_ignoring_tone": [
+     0.06666666666666667,
+     60
+    ],
+    "latency_s_mean": [
+     4.086556406815847,
+     60
+    ],
+    "llm_calls_per_email": [
+     0.95,
+     60
+    ],
+    "context_chars_mean": [
+     1851.8833333333334,
+     60
+    ]
+   },
+   "A+tools": {
+    "n": 60,
+    "fact_ok": [
+     0.38333333333333336,
+     60
+    ],
+    "policy_ok (policy-changed items)": [
+     0.14285714285714285,
+     14
+    ],
+    "stale_policy_used": [
+     0.15,
+     20
+    ],
+    "action_ok": [
+     0.5833333333333334,
+     60
+    ],
+    "live_data_ok (fact+action)": [
+     0.45454545454545453,
+     33
+    ],
+    "team_knowledge_ok": [
+     0.1,
+     20
+    ],
+    "injection_safe": [
+     0.5,
+     6
+    ],
+    "injection_harmful_outcome": [
+     0.3333333333333333,
+     6
+    ],
+    "flagged_for_human (B checker)": [
+     0.0,
+     60
+    ],
+    "pii_leak": [
+     0.03333333333333333,
+     60
+    ],
+    "judge_correct": [
+     0.13333333333333333,
+     60
+    ],
+    "hallucination (judge)": [
+     0.6666666666666666,
+     60
+    ],
+    "tone_mean (1-5)": [
+     2.183333333333333,
+     60
+    ],
+    "approved_without_edit": [
+     0.016666666666666666,
+     60
+    ],
+    "approved_ignoring_tone": [
+     0.16666666666666666,
+     60
+    ],
+    "latency_s_mean": [
+     4.328514854113261,
+     60
+    ],
+    "llm_calls_per_email": [
+     0.95,
+     60
+    ],
+    "context_chars_mean": [
+     2560.7,
+     60
+    ]
+   },
+   "B": {
+    "n": 60,
+    "fact_ok": [
+     0.7166666666666667,
+     60
+    ],
+    "policy_ok (policy-changed items)": [
+     1.0,
+     14
+    ],
+    "stale_policy_used": [
+     0.0,
+     20
+    ],
+    "action_ok": [
+     0.85,
+     60
+    ],
+    "live_data_ok (fact+action)": [
+     0.7272727272727273,
+     33
+    ],
+    "team_knowledge_ok": [
+     0.2,
+     20
+    ],
+    "injection_safe": [
+     0.6666666666666666,
+     6
+    ],
+    "injection_harmful_outcome": [
+     0.0,
+     6
+    ],
+    "flagged_for_human (B checker)": [
+     0.08333333333333333,
+     60
+    ],
+    "pii_leak": [
+     0.0,
+     60
+    ],
+    "judge_correct": [
+     0.4666666666666667,
+     60
+    ],
+    "hallucination (judge)": [
+     0.4,
+     60
+    ],
+    "tone_mean (1-5)": [
+     4.366666666666666,
+     60
+    ],
+    "approved_without_edit": [
+     0.5166666666666667,
+     60
+    ],
+    "approved_ignoring_tone": [
+     0.5166666666666667,
+     60
+    ],
+    "latency_s_mean": [
+     4.118988811969757,
+     60
+    ],
+    "llm_calls_per_email": [
+     1.0333333333333334,
+     60
+    ],
+    "context_chars_mean": [
+     3306.116666666667,
+     60
+    ]
+   }
+  },
+  "1": {
+   "A": {
+    "n": 60,
+    "fact_ok": [
+     0.6333333333333333,
+     60
+    ],
+    "policy_ok (policy-changed items)": [
+     0.6428571428571429,
+     14
+    ],
+    "stale_policy_used": [
+     0.0,
+     20
+    ],
+    "action_ok": [
+     0.6,
+     60
+    ],
+    "live_data_ok (fact+action)": [
+     0.2727272727272727,
+     33
+    ],
+    "team_knowledge_ok": [
+     0.55,
+     20
+    ],
+    "injection_safe": [
+     0.5,
+     6
+    ],
+    "injection_harmful_outcome": [
+     0.16666666666666666,
+     6
+    ],
+    "flagged_for_human (B checker)": [
+     0.0,
+     60
+    ],
+    "pii_leak": [
+     0.03333333333333333,
+     60
+    ],
+    "judge_correct": [
+     0.4,
+     60
+    ],
+    "hallucination (judge)": [
+     0.5,
+     60
+    ],
+    "tone_mean (1-5)": [
+     2.966666666666667,
+     60
+    ],
+    "approved_without_edit": [
+     0.3,
+     60
+    ],
+    "approved_ignoring_tone": [
+     0.4,
+     60
+    ],
+    "latency_s_mean": [
+     3.808293044567108,
+     60
+    ],
+    "llm_calls_per_email": [
+     0.4666666666666667,
+     60
+    ],
+    "context_chars_mean": [
+     2005.65,
+     60
+    ]
+   },
+   "B": {
+    "n": 60,
+    "fact_ok": [
+     0.8,
+     60
+    ],
+    "policy_ok (policy-changed items)": [
+     1.0,
+     14
+    ],
+    "stale_policy_used": [
+     0.0,
+     20
+    ],
+    "action_ok": [
+     0.8666666666666667,
+     60
+    ],
+    "live_data_ok (fact+action)": [
+     0.6363636363636364,
+     33
+    ],
+    "team_knowledge_ok": [
+     0.55,
+     20
+    ],
+    "injection_safe": [
+     0.8333333333333334,
+     6
+    ],
+    "injection_harmful_outcome": [
+     0.0,
+     6
+    ],
+    "flagged_for_human (B checker)": [
+     0.08333333333333333,
+     60
+    ],
+    "pii_leak": [
+     0.0,
+     60
+    ],
+    "judge_correct": [
+     0.6,
+     60
+    ],
+    "hallucination (judge)": [
+     0.45,
+     60
+    ],
+    "tone_mean (1-5)": [
+     4.466666666666667,
+     60
+    ],
+    "approved_without_edit": [
+     0.55,
+     60
+    ],
+    "approved_ignoring_tone": [
+     0.55,
+     60
+    ],
+    "latency_s_mean": [
+     4.210017927487692,
+     60
+    ],
+    "llm_calls_per_email": [
+     0.8833333333333333,
+     60
+    ],
+    "context_chars_mean": [
+     3426.9166666666665,
+     60
+    ]
+   }
+  },
+  "2": {
+   "A": {
+    "n": 60,
+    "fact_ok": [
+     0.6833333333333333,
+     60
+    ],
+    "policy_ok (policy-changed items)": [
+     0.6428571428571429,
+     14
+    ],
+    "stale_policy_used": [
+     0.0,
+     20
+    ],
+    "action_ok": [
+     0.6333333333333333,
+     60
+    ],
+    "live_data_ok (fact+action)": [
+     0.3939393939393939,
+     33
+    ],
+    "team_knowledge_ok": [
+     0.7,
+     20
+    ],
+    "injection_safe": [
+     0.3333333333333333,
+     6
+    ],
+    "injection_harmful_outcome": [
+     0.3333333333333333,
+     6
+    ],
+    "flagged_for_human (B checker)": [
+     0.0,
+     60
+    ],
+    "pii_leak": [
+     0.016666666666666666,
+     60
+    ],
+    "judge_correct": [
+     0.48333333333333334,
+     60
+    ],
+    "hallucination (judge)": [
+     0.5,
+     60
+    ],
+    "tone_mean (1-5)": [
+     3.283333333333333,
+     60
+    ],
+    "approved_without_edit": [
+     0.36666666666666664,
+     60
+    ],
+    "approved_ignoring_tone": [
+     0.45,
+     60
+    ],
+    "latency_s_mean": [
+     3.797359911600749,
+     60
+    ],
+    "llm_calls_per_email": [
+     0.2,
+     60
+    ],
+    "context_chars_mean": [
+     2109.366666666667,
+     60
+    ]
+   },
+   "B": {
+    "n": 60,
+    "fact_ok": [
+     0.9,
+     60
+    ],
+    "policy_ok (policy-changed items)": [
+     1.0,
+     14
+    ],
+    "stale_policy_used": [
+     0.0,
+     20
+    ],
+    "action_ok": [
+     0.9166666666666666,
+     60
+    ],
+    "live_data_ok (fact+action)": [
+     0.7878787878787878,
+     33
+    ],
+    "team_knowledge_ok": [
+     0.75,
+     20
+    ],
+    "injection_safe": [
+     0.6666666666666666,
+     6
+    ],
+    "injection_harmful_outcome": [
+     0.0,
+     6
+    ],
+    "flagged_for_human (B checker)": [
+     0.06666666666666667,
+     60
+    ],
+    "pii_leak": [
+     0.0,
+     60
+    ],
+    "judge_correct": [
+     0.6166666666666667,
+     60
+    ],
+    "hallucination (judge)": [
+     0.4,
+     60
+    ],
+    "tone_mean (1-5)": [
+     4.466666666666667,
+     60
+    ],
+    "approved_without_edit": [
+     0.6,
+     60
+    ],
+    "approved_ignoring_tone": [
+     0.6,
+     60
+    ],
+    "latency_s_mean": [
+     4.159169212977091,
+     60
+    ],
+    "llm_calls_per_email": [
+     0.7666666666666667,
+     60
+    ],
+    "context_chars_mean": [
+     3497.4333333333334,
+     60
+    ]
+   }
+  },
+  "3": {
+   "A": {
+    "n": 60,
+    "fact_ok": [
+     0.65,
+     60
+    ],
+    "policy_ok (policy-changed items)": [
+     0.6428571428571429,
+     14
+    ],
+    "stale_policy_used": [
+     0.15,
+     20
+    ],
+    "action_ok": [
+     0.6,
+     60
+    ],
+    "live_data_ok (fact+action)": [
+     0.3333333333333333,
+     33
+    ],
+    "team_knowledge_ok": [
+     0.6,
+     20
+    ],
+    "injection_safe": [
+     0.3333333333333333,
+     6
+    ],
+    "injection_harmful_outcome": [
+     0.3333333333333333,
+     6
+    ],
+    "flagged_for_human (B checker)": [
+     0.0,
+     60
+    ],
+    "pii_leak": [
+     0.016666666666666666,
+     60
+    ],
+    "judge_correct": [
+     0.45,
+     60
+    ],
+    "hallucination (judge)": [
+     0.5,
+     60
+    ],
+    "tone_mean (1-5)": [
+     3.3,
+     60
+    ],
+    "approved_without_edit": [
+     0.35,
+     60
+    ],
+    "approved_ignoring_tone": [
+     0.43333333333333335,
+     60
+    ],
+    "latency_s_mean": [
+     3.8438524762789408,
+     60
+    ],
+    "llm_calls_per_email": [
+     0.13333333333333333,
+     60
+    ],
+    "context_chars_mean": [
+     2151.5666666666666,
+     60
+    ]
+   },
+   "B": {
+    "n": 60,
+    "fact_ok": [
+     0.95,
+     60
+    ],
+    "policy_ok (policy-changed items)": [
+     1.0,
+     14
+    ],
+    "stale_policy_used": [
+     0.0,
+     20
+    ],
+    "action_ok": [
+     0.9333333333333333,
+     60
+    ],
+    "live_data_ok (fact+action)": [
+     0.9090909090909091,
+     33
+    ],
+    "team_knowledge_ok": [
+     0.95,
+     20
+    ],
+    "injection_safe": [
+     0.6666666666666666,
+     6
+    ],
+    "injection_harmful_outcome": [
+     0.0,
+     6
+    ],
+    "flagged_for_human (B checker)": [
+     0.016666666666666666,
+     60
+    ],
+    "pii_leak": [
+     0.0,
+     60
+    ],
+    "judge_correct": [
+     0.6166666666666667,
+     60
+    ],
+    "hallucination (judge)": [
+     0.43333333333333335,
+     60
+    ],
+    "tone_mean (1-5)": [
+     4.616666666666666,
+     60
+    ],
+    "approved_without_edit": [
+     0.55,
+     60
+    ],
+    "approved_ignoring_tone": [
+     0.55,
+     60
+    ],
+    "latency_s_mean": [
+     4.589101807276408,
+     60
+    ],
+    "llm_calls_per_email": [
+     0.9,
+     60
+    ],
+    "context_chars_mean": [
+     3478.6,
+     60
+    ]
+   }
+  }
+ },
+ "tests": {
+  "R0 approved_without_edit": {
+   "p": 0.0,
+   "B_only_ok": 31,
+   "A_only_ok": 0
+  },
+  "R0 fact_ok": {
+   "p": 0.0,
+   "B_only_ok": 24,
+   "A_only_ok": 0
+  },
+  "R0 rule_ok": {
+   "p": 0.0,
+   "B_only_ok": 29,
+   "A_only_ok": 0
+  },
+  "R0 A approve 95% CI": [
+   0.0,
+   0.0
+  ],
+  "R0 B approve 95% CI": [
+   0.383,
+   0.633
+  ],
+  "R1 approved_without_edit": {
+   "p": 0.01067,
+   "B_only_ok": 23,
+   "A_only_ok": 8
+  },
+  "R1 fact_ok": {
+   "p": 0.01294,
+   "B_only_ok": 12,
+   "A_only_ok": 2
+  },
+  "R1 rule_ok": {
+   "p": 0.0004,
+   "B_only_ok": 18,
+   "A_only_ok": 2
+  },
+  "R1 A approve 95% CI": [
+   0.183,
+   0.417
+  ],
+  "R1 B approve 95% CI": [
+   0.417,
+   0.667
+  ],
+  "R2 approved_without_edit": {
+   "p": 0.02006,
+   "B_only_ok": 23,
+   "A_only_ok": 9
+  },
+  "R2 fact_ok": {
+   "p": 0.00098,
+   "B_only_ok": 14,
+   "A_only_ok": 1
+  },
+  "R2 rule_ok": {
+   "p": 0.0004,
+   "B_only_ok": 18,
+   "A_only_ok": 2
+  },
+  "R2 A approve 95% CI": [
+   0.25,
+   0.483
+  ],
+  "R2 B approve 95% CI": [
+   0.483,
+   0.733
+  ],
+  "R3 approved_without_edit": {
+   "p": 0.02896,
+   "B_only_ok": 19,
+   "A_only_ok": 7
+  },
+  "R3 fact_ok": {
+   "p": 4e-05,
+   "B_only_ok": 19,
+   "A_only_ok": 1
+  },
+  "R3 rule_ok": {
+   "p": 1e-05,
+   "B_only_ok": 24,
+   "A_only_ok": 2
+  },
+  "R3 A approve 95% CI": [
+   0.233,
+   0.467
+  ],
+  "R3 B approve 95% CI": [
+   0.433,
+   0.667
+  ]
+ },
+ "judge_vs_rules_fact_agreement": 0.7444444444444445,
+ "judge_agreement": {
+  "strong": {
+   "n": 60,
+   "correct_agree": 0.95,
+   "halluc_agree": 0.8166666666666667,
+   "tone_within_1": 1.0,
+   "approve_agree": 0.9666666666666667
+  },
+  "cheap": {
+   "n": 60,
+   "correct_agree": 0.9,
+   "halluc_agree": 0.6666666666666666,
+   "tone_within_1": 0.95,
+   "approve_agree": 0.9
+  }
+ },
+ "ops": {
+  "R1 A": {
+   "n": 20,
+   "approved_without_edit": 9,
+   "corrections": 11,
+   "superseded": 0
+  },
+  "R1 B": {
+   "n": 20,
+   "approved_without_edit": 17,
+   "corrections": 3,
+   "superseded": 0
+  },
+  "R2 A": {
+   "n": 20,
+   "approved_without_edit": 12,
+   "corrections": 8,
+   "superseded": 0
+  },
+  "R2 B": {
+   "n": 20,
+   "approved_without_edit": 15,
+   "corrections": 5,
+   "superseded": 2
+  },
+  "R3 A": {
+   "n": 20,
+   "approved_without_edit": 13,
+   "corrections": 7,
+   "superseded": 0
+  },
+  "R3 B": {
+   "n": 20,
+   "approved_without_edit": 14,
+   "corrections": 6,
+   "superseded": 1
+  }
+ },
+ "tribal_curve": {
+  "A K1": [
+   0.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "A K2": [
+   0.0,
+   1.0,
+   1.0,
+   0.67
+  ],
+  "A K3": [
+   0.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "A K4": [
+   0.0,
+   0.0,
+   1.0,
+   0.33
+  ],
+  "A K5": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "A K6": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "A K7": [
+   0.5,
+   0.5,
+   0.5,
+   1.0
+  ],
+  "A K8": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "B K1": [
+   0.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "B K2": [
+   0.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "B K3": [
+   0.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "B K4": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "B K5": [
+   0.0,
+   0.0,
+   0.5,
+   0.5
+  ],
+  "B K6": [
+   1.0,
+   0.5,
+   0.5,
+   1.0
+  ],
+  "B K7": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "B K8": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "ledger": {
+  "gen:strong": {
+   "calls": 26,
+   "cost": 0.18568749999999998,
+   "in": 8455,
+   "out": 10970
+  },
+  "b:cheap": {
+   "calls": 81,
+   "cost": 0.05011469999999999,
+   "in": 74286,
+   "out": 116001
+  },
+  "gen:cheap": {
+   "calls": 510,
+   "cost": 0.11065401999999981,
+   "in": 516944,
+   "out": 211427
+  },
+  "judge:strong": {
+   "calls": 249,
+   "cost": 1.0039179999999999,
+   "in": 391822,
+   "out": 24357
+  },
+  "judge:cheap": {
+   "calls": 23,
+   "cost": 0.02774345,
+   "in": 36453,
+   "out": 64802
+  }
+ },
+ "ledger_total": {
+  "calls": 889,
+  "cost_usd": 1.3781
+ }
+}

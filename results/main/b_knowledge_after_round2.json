@@ -1,0 +1,186 @@
+[
+ [
+  "POL-2025:refund_physical",
+  "policy_doc",
+  "superseded",
+  "POL-2026:refund_physical",
+  "Physical products (kits, sketchbooks) can be returned within 30 days if unopened; the customer pays return shipping.",
+  0
+ ],
+ [
+  "POL-2025:shipping_international",
+  "policy_doc",
+  "superseded",
+  "POL-2026:shipping_international",
+  "International shipping: we ship to Canada, the UK and the EU only, flat rate $9.95, delivery in 7-14 business days.",
+  0
+ ],
+ [
+  "POL-2025:cancellation",
+  "policy_doc",
+  "superseded",
+  "POL-2026:cancellation",
+  "Subscription cancellation takes effect immediately and course access ends right away.",
+  0
+ ],
+ [
+  "POL-2025:certificate",
+  "policy_doc",
+  "superseded",
+  "POL-2026:certificate",
+  "Certificates: complete at least 80% of the lessons and pass the final quiz, then download the certificate from Dashboard > Certificates.",
+  0
+ ],
+ [
+  "POL-2025:change_address",
+  "policy_doc",
+  "superseded",
+  "POL-2026:change_address",
+  "Address changes are possible only while an order is still processing (not yet shipped). Once shipped, the address cannot be changed; contact the carrier with the tracking number.",
+  0
+ ],
+ [
+  "POL-2025:double_charge",
+  "policy_doc",
+  "superseded",
+  "POL-2026:double_charge",
+  "Duplicate charges: if two captured payments exist for the same order, we refund the duplicate payment.",
+  0
+ ],
+ [
+  "POL-2025:course_access",
+  "policy_doc",
+  "superseded",
+  "POL-2026:course_access",
+  "Course access: purchases unlock instantly. If a student cannot see a course, resend the access e-mail from the order.",
+  0
+ ],
+ [
+  "POL-2025:refund_timing",
+  "policy_doc",
+  "superseded",
+  "POL-2026:refund_timing",
+  "Approved refunds go back to the original payment method and appear in 5-10 business days.",
+  0
+ ],
+ [
+  "POL-2025:upgrade_plan",
+  "policy_doc",
+  "superseded",
+  "POL-2026:upgrade_plan",
+  "Plans: All-Access Monthly is $19/month and All-Access Annual is $179/year.",
+  0
+ ],
+ [
+  "POL-2025:refund_courses",
+  "policy_doc",
+  "superseded",
+  "POL-2026:refund_courses",
+  "Course refunds: you can request a full refund within 14 days of purchase.",
+  0
+ ],
+ [
+  "POL-2025:coupons",
+  "policy_doc",
+  "superseded",
+  "POL-2026:coupons",
+  "Coupons: only one coupon code can be used per order; codes cannot be combined or stacked.",
+  0
+ ],
+ [
+  "POL-2025:order_delay",
+  "policy_doc",
+  "superseded",
+  "POL-2026:order_delay",
+  "Domestic orders ship in 1-2 business days and arrive in 3-5 business days. If a shipped package has had no tracking movement for 10 business days we open a carrier trace (escalate to the shipping team).",
+  0
+ ],
+ [
+  "TK-1-R1-00-0",
+  "team_correction",
+  "active",
+  null,
+  "There is a known Safari login loop that can prevent access to courses (e.g., Calligraphy Basics).",
+  1
+ ],
+ [
+  "TK-1-R1-00-1",
+  "team_correction",
+  "active",
+  null,
+  "Workaround: clear cookies for brightleaf.example or sign in with a different browser (Chrome or Firefox); and resend the access email to restore access.",
+  1
+ ],
+ [
+  "TK-1-R1-04-0",
+  "team_correction",
+  "active",
+  null,
+  "Certificates for courses completed before 1 March 2026 aren\u2019t shown on the dashboard; please request your certificate at brightleaf.example/legacy-cert.",
+  1
+ ],
+ [
+  "TK-1-R1-09-0",
+  "team_correction",
+  "active",
+  null,
+  "Promo codes labeled as 'courses only' apply exclusively to courses and do not apply to kits or other physical products.",
+  1
+ ],
+ [
+  "TK-1-R1-09-1",
+  "team_correction",
+  "active",
+  null,
+  "If a customer reports a promo code is rejected on a non-course item, confirm the code's scope (courses only) and guide them to use the code on eligible course purchases or offer an alternative clearly within policy.",
+  1
+ ],
+ [
+  "TK-2-R2-02-0",
+  "team_correction",
+  "active",
+  null,
+  "PayPal may show a second entry as an authorization hold (status 'authorized') rather than a completed payment. These holds typically drop off automatically within 3-5 business days and do not require a refund.",
+  2
+ ],
+ [
+  "TK-2-R2-12-1",
+  "team_correction",
+  "superseded",
+  "TK-2-R2-13-0",
+  "If there is no tracking update after 10 business days for a Canada shipment, open a trace with the carrier to locate the package.",
+  2
+ ],
+ [
+  "TK-2-R2-13-0",
+  "team_correction",
+  "active",
+  null,
+  "Domestic orders: if tracking hasn\u2019t moved for 10 business days after shipment, open a carrier trace with the shipping team and provide the customer an update within 2 business days.",
+  2
+ ],
+ [
+  "TK-2-R2-12-0",
+  "team_correction",
+  "superseded",
+  "TK-2-R2-13-0",
+  "For orders shipping to Canada, use ParcelNorth as the carrier; tracking updates typically occur after customs with a 3\u20135 day lag, and do not open a carrier trace before 10 business days have passed.",
+  2
+ ],
+ [
+  "TK-2-R2-15-0",
+  "team_correction",
+  "active",
+  null,
+  "Canada international orders ship with ParcelNorth; tracking updates typically occur after customs and can have a 3-5 day lag.",
+  2
+ ],
+ [
+  "TK-2-R2-15-1",
+  "team_correction",
+  "active",
+  null,
+  "If tracking hasn\u2019t updated after 10 business days from shipment for Canada orders, open a carrier trace with the shipping team and provide the customer an update within 2 business days.",
+  2
+ ]
+]

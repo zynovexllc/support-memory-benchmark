@@ -1,0 +1,13 @@
+# Secrets and local config
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+.pytest_cache/
+
+# Local runs (the committed run is results/main/)
+results/replay/
+results/smoke/
