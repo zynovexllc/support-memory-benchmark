@@ -107,6 +107,7 @@ def summarize(d: Path) -> dict:
     if ja.exists():
         jr = load(ja)
         base = {(r["item"], r["system"]): r["judge"] for r in rows if r["round"] == 0}
+        rule_ok = {(r["item"], r["system"]): r["rule_ok"] for r in rows if r["round"] == 0}
         res = {}
         for model in ("strong", "cheap"):
             sub = [x for x in jr if x["judge_model"] == model and (x["item"], x["system"]) in base]
@@ -116,8 +117,10 @@ def summarize(d: Path) -> dict:
                     "correct_agree": sum(x["correct"] == base[(x["item"], x["system"])]["correct"] for x in sub) / len(sub),
                     "halluc_agree": sum(x["hallucination"] == base[(x["item"], x["system"])]["hallucination"] for x in sub) / len(sub),
                     "tone_within_1": sum(abs(x["tone"] - base[(x["item"], x["system"])]["tone"]) <= 1 for x in sub) / len(sub),
-                    "approve_agree": sum((x["tone"] >= 4 and not x["hallucination"]) ==
-                                         (base[(x["item"], x["system"])]["tone"] >= 4 and not base[(x["item"], x["system"])]["hallucination"])
+                    # same definition as approve(): the rule check is shared, only the judge verdict differs
+                    "approve_agree": sum(approve({"rule_ok": rule_ok[(x["item"], x["system"])], "judge": x}) ==
+                                         approve({"rule_ok": rule_ok[(x["item"], x["system"])],
+                                                  "judge": base[(x["item"], x["system"])]})
                                          for x in sub) / len(sub)}
         out["judge_agreement"] = res
     # ops (learning) logs
@@ -177,7 +180,8 @@ def plot(out, rounds, d):
         ax.set_title(title)
         ax.set_xlabel("operating round (corrections applied before re-test)")
         ax.set_xticks(rounds)
-        ax.set_ylim(0, 100)
+        ax.set_ylim(0, 103)
+        ax.set_yticks(range(0, 101, 20))
         ax.set_ylabel("% of 60 held-out e-mails" if key != "policy_ok (policy-changed items)" else "% of policy-change items")
         ax.grid(alpha=.3)
     axes[0].legend(fontsize=8, loc="lower right")
@@ -193,7 +197,8 @@ def plot(out, rounds, d):
     ax.set_title("Items that need team knowledge (learned only from corrections), n=20")
     ax.set_xlabel("round")
     ax.set_xticks(rounds)
-    ax.set_ylim(0, 100)
+    ax.set_ylim(0, 103)
+    ax.set_yticks(range(0, 101, 20))
     ax.set_ylabel("% correct (fact + action)")
     ax.grid(alpha=.3)
     ax.legend()

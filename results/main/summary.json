@@ -792,7 +792,7 @@
    "correct_agree": 0.9,
    "halluc_agree": 0.6666666666666666,
    "tone_within_1": 0.95,
-   "approve_agree": 0.9
+   "approve_agree": 0.9166666666666666
   }
  },
  "ops": {

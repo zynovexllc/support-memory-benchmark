@@ -41,8 +41,10 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install -r requirements.txt
+      # No API key or secret. The runner downloads the pinned Docker images and the pinned embedding
+      # model from the internet on every run (no cache between runs); only model calls are offline.
       - name: Replay (no API key, LLM_CACHE_ONLY=1) and diff against results/main
         run: make replay
       - name: Stop services
         if: always()
-        run: docker compose down -v
+        run: make clean

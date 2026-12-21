@@ -1,8 +1,11 @@
-# Local services for a full run: Postgres + pgvector and a local embedding model. Data is not persisted.
+# Local services for a full run: Postgres + pgvector and a local embedding model.
+# Images and the embedding model revision are pinned. The first start downloads the images and the model
+# weights from the internet; the model is kept in the embed_models volume, so later starts work offline.
+# The database lives in tmpfs and is not persisted.
 name: support-memory-benchmark
 services:
   db:
-    image: pgvector/pgvector:pg18
+    image: pgvector/pgvector:pg18@sha256:38681dc6eaf55308e2a4c6de392d131652dcfac70e1263e35cd9b5ea3fe39782
     environment: {POSTGRES_DB: mp, POSTGRES_USER: mp, POSTGRES_PASSWORD: local-only}
     ports: ["127.0.0.1:15499:5432"]
     tmpfs: [/var/lib/postgresql]
@@ -11,8 +14,8 @@ services:
       interval: 2s
       retries: 30
   embeddings:
-    image: ghcr.io/huggingface/text-embeddings-inference:cpu-1.8
-    command: ["--model-id", "BAAI/bge-small-en-v1.5", "--port", "80"]
+    image: ghcr.io/huggingface/text-embeddings-inference:cpu-1.8@sha256:8de25e75ce39617f17f2f6c77d60a4f75b65e779ed5005420eb1400072a15c1c
+    command: ["--model-id", "BAAI/bge-small-en-v1.5", "--revision", "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a", "--port", "80"]
     volumes: ["embed_models:/data"]
     ports: ["127.0.0.1:18099:80"]
     healthcheck:
